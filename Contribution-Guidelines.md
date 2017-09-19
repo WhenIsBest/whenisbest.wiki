@@ -11,7 +11,7 @@ If you see that no current issue addresses your concern, then time to make a new
 - **Use labels**. Using labels help us determine what kind of a problem the issue address and _who should fix it_. The most important labels are _back-end_ and _user interface_, though the other ones are certainly helpful too. 
 
 ### Branches
-Do not work on the master branch. Do not work on the master branch. Do not work on the master branch.
+**Do not work on the master branch. Do not work on the master branch. Do not work on the master branch.**
 
 This applies to all edits but _especially for code_. Go ahead and make a branch if you want to edit/add/delete something. Use **short, descriptive name** for a branch. The name should be describing what you are working on. For example, "user_interface", "calendar".   
  
