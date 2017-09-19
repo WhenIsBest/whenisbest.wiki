@@ -1,7 +1,7 @@
 ## Want to contribute? Please read this first.
 
 ### Issues
-First thing first, before creating a Github issue, explore the current issues first. The question you're asking or the problem you've encountered might've been brought up already before. If you see that little activity has been done to resolve the issue, feel free to comment on it! The main point is: _Don't make an issue that already exists_. 
+First things first, before creating a Github issue, explore the current issues first. The question you're asking or the problem you've encountered might've been brought up already before. If you see that little activity has been done to resolve the issue, feel free to comment on it! The main point is: _Don't make an issue that already exists_. 
 
 If you see that no current issue addresses your concern, then time to make a new issue!
 
