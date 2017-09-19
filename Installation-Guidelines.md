@@ -15,7 +15,7 @@ ruby -v
 ```
 sqlite3 --version
 ```
-4. Then, ff you _have not_ installed rails, type in this command:
+4. Then, if you _have not_ installed rails, type in this command:
 ```
 gem install rails
 ```
