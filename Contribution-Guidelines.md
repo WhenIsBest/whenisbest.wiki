@@ -33,4 +33,4 @@ This is the step you do when you want your changes in your branch to merge with 
 - **Description.** If you've followed the commits guidelines above, writing a description is almost unnecessary because the commits will already tell us the changes you've made. You can still write a description if you want though!
 
 ### Code
-As of right now, we don't have a specific style of code that everyone is required to use. Maybe we'll have something like that in the future (stay tuned!). In general though, please **comment your code**!! 
+As of right now, we don't have a specific style of code that everyone is required to use. Maybe we'll have something like that in the future (stay tuned!). In general though, please stay organized, clean, and **comment your code**!! 
