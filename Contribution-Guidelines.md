@@ -28,7 +28,7 @@ First of all, 100% of your commits should be in a branch. The only times anyone 
 This is the step you do when you want your changes in your branch to merge with the master branch. Pull requests allow us to review the changes you've made and to see which issues you've resolved.
 
 **When making a pull request:**
-- **Fix something.** The only time you should be making a pull request is if you've fixed an issue of even multiple issues. Don't submit a pull request of unfinished work 
+- **Fix something.** The only time you should be making a pull request is if you've fixed an issue or even multiple issues. Don't submit a pull request of unfinished work.
 - **Reference the issue.** Like commits, please reference the issue(s) that you're fixing in your pull request name as well as a general descriptive title of what you've changed.
 - **Description.** If you've followed the commits guidelines above, writing a description is almost unnecessary because the commits will already tell us the changes you've made. You can still write a description if you want though!
 
