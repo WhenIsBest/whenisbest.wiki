@@ -8,7 +8,7 @@ If you see that no current issue addresses your concern, then time to make a new
 **When making a new issue:**
 - **Use a clear, descriptive name**. Names like "Question", "This doesn't work", are not good enough. It's okay if it is of considerable length as long as it distinguishes what the problem is. A good example is "Pressing 'Cancel' on calendar event page might take you to the wrong page" (see [#87](https://github.com/WhenIsBest/whenisbest/issues/87)).
 - **Describe the problem in detail**. Sometimes the name itself can be self-explanatory of what the problem is. Other times the problem can still be vague. Regardless of the name, it's still good to tell us _how_ and _where_ this problem occurs. _Pictures_ can also be helpful in visualizing the problem. 
-- **Use labels**. Using labels help us determine what kind of a problem the issue address and _who should fix it_. The most important labels are _back-end_ and _user interface_, though the other ones are certainly helpful too. 
+- **Use labels**. Using labels help us determine what kind of a problem the issue addresses and _who should fix it_. The most important labels are _back-end_ and _user interface_, though the other ones are certainly helpful too. 
 
 ### Branches
 **Do not work on the master branch. Do not work on the master branch. Do not work on the master branch.**
