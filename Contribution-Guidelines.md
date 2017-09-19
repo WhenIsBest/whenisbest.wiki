@@ -34,5 +34,3 @@ This is the step you do when you want your changes in your branch to merge with 
 
 ### Code
 As of right now, we don't have a specific style of code that everyone is required to use. Maybe we'll have something like that in the future (stay tuned!). In general though, please stay organized, clean, and **comment your code**!! 
-
-### This is Cool
